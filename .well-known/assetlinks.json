@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.tawfik.mahami",
+        "sha256_cert_fingerprints": ["10:F4:92:83:F7:29:67:FC:5E:1C:A3:4D:BE:8F:19:61:E4:80:44:12:21:25:E9:06:54:D2:61:B7:7B:24:A5:72"]
+      }
+    }]
